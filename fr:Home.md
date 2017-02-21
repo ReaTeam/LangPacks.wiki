@@ -15,7 +15,7 @@ Voici la recette pour modifier un pack de langue sur ce dépôt via GitHub (il f
   [https://github.com/*VotrePseudo*/LangPacks](https://github.com/VotrePseudo/LangPacks).  
   [![Fork](https://i.imgur.com/NjFneq7.png)](https://github.com/ReaTeam/LangPacks/fork)
 
-- Naviguer dans le dossier *Translation*s et télécharger le fichier ReaperLangPack
+- Naviguer dans le dossier *Translations* et télécharger le fichier ReaperLangPack
   désiré. Modifier à sa guise sur son ordinateur puis cliquer sur *Upload files*
   (toujours depuis le dossier *Translations*). Glisser/déposer le fichier édité
   dans la fenêtre et valider.  
