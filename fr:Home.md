@@ -26,3 +26,7 @@ Voici la recette pour modifier un pack de langue sur ce dépôt via GitHub (il f
    *Settings* de votre fork et cliquer sur *Delete this repository*. Cette opération
    un peu barbare est toute fois nécessaire pour s'assurer de ne pas se baser sur
    une ancienne version du pack de langue.
+
+## Mettre à jour pour une nouvelle version de REAPER
+
+TODO
