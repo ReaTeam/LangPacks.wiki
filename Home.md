@@ -17,8 +17,8 @@ Here are the steps to modify a langpack on this repository using GitHub (a free 
 
 - Browse to the *Translations* folder and download the desired ReaperLangPack
   file. Edit as you wish on your computer then click on *Upload files*
-  (still from the *Translations* folder). Drag/drop the edited file into the
-  window and validate.  
+  (still from the *Translations* folder). Drag and drop the edited file into
+  the window and validate.  
   ![Upload files](https://i.imgur.com/hDrdFHg.png)
 
 - Click on the *Pull request* link at the right then on *Create pull request*.
