@@ -1,4 +1,4 @@
-**Contenu dans cette page**
+**Contenu de cette page**
 
 1. [Proposer une modification](#proposer-une-modification)
 2. [Mettre à jour pour une nouvelle version de REAPER](#mettre-à-jour-pour-une-nouvelle-version-de-reaper)
