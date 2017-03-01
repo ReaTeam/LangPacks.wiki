@@ -46,7 +46,7 @@ To update a LangPack to current REAPER version, you have to use a command line t
 * `;` at line start means that the string is untranslated
 * `;^` at line start means the string is already translated in `[common]` section, but you can overide the translation here localy.
 
-##Tools
+## Tools
 You can use any code editor to translate ReaperLangPacks.
 
 On Windows, you can use [NotePad++](https://notepad-plus-plus.org/) and the [X-Raym ReaperLangPack Color Syntax](https://www.extremraym.com/reaperlangpack-syntax-highlighting-colors-for-notepad/) to make the translation easier.
