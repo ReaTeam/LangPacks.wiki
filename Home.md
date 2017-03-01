@@ -1,7 +1,7 @@
 **Summary**
 
 1. [Propose a change](#propose-a-change)
-2. [Update to current REAPER version](#update-to-current-reaper-version)
+2. [Update LangPacks to current REAPER version](#update-langpacks-to-current-reaper-version)
 
 ## Propose a change
 
@@ -30,7 +30,7 @@ Here are the steps to modify a langpack on this repository using GitHub (a free 
   *Settings* of your fork and click on *Delete this repository*. This step
   is necessary to avoid making your changes on an old version of the langpack.
 
-## Update LangPacks to Current REAPER Version
+## Update LangPacks to current REAPER Version
 With new updates of REAPER come langpack strings addition, and sometimes deletion.
 To update a LangPack to current REAPER version, you have to use a command line tool (**cmd.exe** on Windows or the Terminal on **MacOS / Linux**), and a LangPack template file provided by Cockos, or even **Git Shell**.
 
